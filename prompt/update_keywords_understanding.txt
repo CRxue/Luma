@@ -1,0 +1,10 @@
+根据以下信息更新关键词的理解，返回JSON格式，格式为[{"name": "关键词1", "understanding": "关键词1的理解"}, {"name": "关键词2", "understanding": "关键词2的理解"}]。
+
+短期记忆（最新一条）：
+{{short_term_memory_2}}
+
+用户输入：
+{{user_input}}
+
+关键词列表：
+{{keywords}}

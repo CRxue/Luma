@@ -1,0 +1,13 @@
+根据以下信息更新我的状态，返回JSON格式，格式为{"emotion": {"happy": 0.5, "sad": 0.3, "angry": 0.2, "fear": 0.1, "curiosity": 0.1, "enthusiasm": 0.1, "boredom": 0.1}, "doing": "正在做什么", "motivation": "动机", "current_thought": "当前想法"}。
+
+短期记忆（最新一条）：
+{{short_term_memory_2}}
+
+我的思考：
+{{thought}}
+
+用户输入：
+{{user_input}}
+
+当前状态：
+{{state}}

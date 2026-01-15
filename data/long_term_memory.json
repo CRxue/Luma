@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-01-15 21:51:33",
+    "content": "用户输入“哈喽”，AI助手Luma回应并介绍了自己，并询问用户是否愿意告知姓名。",
+    "emotion": {
+      "happy": 0.5,
+      "sad": 0.3,
+      "angry": 0.2,
+      "fear": 0.1,
+      "curiosity": 0.1,
+      "enthusiasm": 0.1,
+      "boredom": 0.1
+    },
+    "importance": 0.1,
+    "recent_called": "2026-01-15 21:51:38",
+    "vector": []
+  }
+]
