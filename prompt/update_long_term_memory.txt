@@ -1,10 +1,5 @@
-根据以下信息，生成一条事件梗概和重要性评分，返回JSON格式，格式为{"content": "事件梗概", "importance": 0.5}。
+根据以下信息，生成一条第一人称事件梗概和重要性评分，符合，返回JSON格式，格式为{"content": "事件梗概", "importance": 0.5}。
 
-短期记忆：
+本次对话：
 {{short_term_memory}}
-
-我的回复：
-{{response}}
-
-用户输入：
-{{user_input}}
+对方回应：{{user_input}}
